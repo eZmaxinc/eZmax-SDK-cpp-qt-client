@@ -1687,6 +1687,7 @@ HEADERS += \
     $${PWD}/Field_eEzsigntemplatesignaturepaymentdetailTaxable.h \
     $${PWD}/Field_eEzsigntemplatesignerMapping.h \
     $${PWD}/Field_eEzsigntemplatesignerRole.h \
+    $${PWD}/Field_eGlaccountContainertype.h \
     $${PWD}/Field_eInscriptionRemunerationinscriptorsellertype.h \
     $${PWD}/Field_eInscriptionRemunerationreferencetype.h \
     $${PWD}/Field_eInscriptionRemunerationtotaltype.h \
@@ -4329,6 +4330,7 @@ SOURCES += \
     $${PWD}/Field_eEzsigntemplatesignaturepaymentdetailTaxable.cpp \
     $${PWD}/Field_eEzsigntemplatesignerMapping.cpp \
     $${PWD}/Field_eEzsigntemplatesignerRole.cpp \
+    $${PWD}/Field_eGlaccountContainertype.cpp \
     $${PWD}/Field_eInscriptionRemunerationinscriptorsellertype.cpp \
     $${PWD}/Field_eInscriptionRemunerationreferencetype.cpp \
     $${PWD}/Field_eInscriptionRemunerationtotaltype.cpp \

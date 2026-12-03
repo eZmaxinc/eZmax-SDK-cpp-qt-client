@@ -1696,6 +1696,7 @@ add_library(${PROJECT_NAME}
   Field_eEzsigntemplatesignaturepaymentdetailTaxable.h
   Field_eEzsigntemplatesignerMapping.h
   Field_eEzsigntemplatesignerRole.h
+  Field_eGlaccountContainertype.h
   Field_eInscriptionRemunerationinscriptorsellertype.h
   Field_eInscriptionRemunerationreferencetype.h
   Field_eInscriptionRemunerationtotaltype.h
@@ -4333,6 +4334,7 @@ add_library(${PROJECT_NAME}
   Field_eEzsigntemplatesignaturepaymentdetailTaxable.cpp
   Field_eEzsigntemplatesignerMapping.cpp
   Field_eEzsigntemplatesignerRole.cpp
+  Field_eGlaccountContainertype.cpp
   Field_eInscriptionRemunerationinscriptorsellertype.cpp
   Field_eInscriptionRemunerationreferencetype.cpp
   Field_eInscriptionRemunerationtotaltype.cpp

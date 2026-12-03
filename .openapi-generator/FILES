@@ -3375,6 +3375,8 @@ client/Field_eEzsigntemplatesignerMapping.cpp
 client/Field_eEzsigntemplatesignerMapping.h
 client/Field_eEzsigntemplatesignerRole.cpp
 client/Field_eEzsigntemplatesignerRole.h
+client/Field_eGlaccountContainertype.cpp
+client/Field_eGlaccountContainertype.h
 client/Field_eInscriptionRemunerationinscriptorsellertype.cpp
 client/Field_eInscriptionRemunerationinscriptorsellertype.h
 client/Field_eInscriptionRemunerationreferencetype.cpp
